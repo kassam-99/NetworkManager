@@ -127,6 +127,29 @@ uncomment the line below (rename to match your file):
 
 ---
 
+## 🔌 Hardware
+
+One Wi-Fi card is enough. It works in one mode at a time, and access point and monitor mode depend on its chipset and driver. Check both with `iw list`.
+
+![One Wi-Fi adapter in managed, access point and monitor mode](docs/lab_setup.png)
+
+### Parts
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%"><img src="docs/components/usb_wifi.jpg" width="250" alt="USB Wi-Fi adapter with antenna"><br><b>USB Wi-Fi adapter</b><br>Use it if the built-in card has no access point or monitor mode</td>
+    <td align="center" valign="top" width="50%"><img src="docs/components/router.jpg" width="250" alt="Wi-Fi router (TP-Link AX1500)"><br><b>Wi-Fi router</b><br>The network you join in managed mode</td>
+  </tr>
+</table>
+
+The photos show the type of part, not this exact build. Credits: [docs/CREDITS.md](docs/CREDITS.md).
+
+### Schematic
+
+![USB Wi-Fi adapter on a Linux host](docs/schematic_adapter.svg)
+
+---
+
 ## ⚙️ Installation
 
 1. **Clone the repository**:
